@@ -1,0 +1,6 @@
+image:
+  repository: ghcr.io/l-and-d/ld-notification-service
+  tag: v1.0.0
+replicas: 1
+port: 3005
+namespace: dev
